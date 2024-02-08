@@ -33,12 +33,21 @@ The Music table (will) hold all my music tracks. These include, but are not limi
 | integer | string | integer | date      | date       | string | string      | string | string | boolean  |
 
 *id* - Unique identifier
+
 *title* - Title of work
+
 *seconds* - Length in seconds
+
 *firstDate* - Date the project was originally created
+
 *latestDate* - Date of last export
+
 *daw* - What DAW (Digital Audio Workstation) was used
+
 *description* - Details (What, why, how...)
+
 *lyrics* - Uh, self explanatory
+
 *isrc* - Uh
+
 *isRemake* - :)
